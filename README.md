@@ -32,7 +32,7 @@ app.py
 ```
 
 ## Setup (Windows PowerShell)
-Use Python 3.14. OpenAI API usage is billed separately from a ChatGPT subscription.
+Use Python 3.14 and OpenAI API.
 
 ```powershell
 py -3.14 -m venv .venv
