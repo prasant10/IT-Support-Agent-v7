@@ -35,8 +35,8 @@ app.py
 Use Python 3.14 and OpenAI API.
 
 ```powershell
-py -3.14 -m venv .venv
-.\.venv\Scripts\Activate.ps1
+python -m venv myenv
+.\myenv\Scripts\Activate
 Copy-Item .env.example .env
 python -m pip install --upgrade pip
 pip install -r requirements.txt
