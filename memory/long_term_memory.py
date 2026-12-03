@@ -1,7 +1,7 @@
 """Consent-based, user-scoped long-term memory stored in SQLite.
 
 Only save a fact when the user explicitly starts a message with 'Remember that'.
-This prototype intentionally does not save passwords, API keys, health data or other secrets.
+This prototype intentionally does not save passwords, API keys, or other secrets.
 """
 import re
 from datetime import datetime, timezone
